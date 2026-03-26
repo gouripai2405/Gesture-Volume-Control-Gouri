@@ -1,59 +1,77 @@
-This is an old backup repository.
+# ✋Gesture Volume Control using Hand Gestures
 
-This repository was used during the development phase of the project.
+An **Infosys Springboard Internship Project** that enables real-time system volume control using hand gestures through a webcam.
 
-For the final submission, please refer to:
+This project uses **MediaPipe** for hand tracking, **OpenCV** for video processing, and **Flask** to provide a live web-based interface.
 
-- Team Repository: https://github.com/Alokagrahari45/Gesture-Volume-Control-Team  
-- Individual Repository: https://github.com/Alokagrahari45/Gesture-Volume-Control-Alok  
+---
 
-This repository is kept only for backup and reference purposes.
+## 🚀 Overview
 
+The system detects the distance between the **thumb** and **index finger** and maps it to system volume levels.  
+It provides real-time visual feedback and gesture status through a browser interface.
 
+---
 
-Gesture Volume Control
+## 🧠 How It Works
 
-📌 Description
+1. Webcam captures live video frames  
+2. MediaPipe detects 21 hand landmarks  
+3. Distance between thumb tip and index tip is calculated  
+4. Distance is mapped to volume range (0–100%)  
+5. Gesture conditions are applied:
+   - Small distance → Volume Down  
+   - Large distance → Volume Up  
+   - Mid-range → Hold  
+6. Volume is controlled using **PyAutoGUI**  
+7. Flask streams video and data to the web UI  
 
-This project controls system volume using hand gestures through a webcam. It uses computer vision techniques to detect hand movements and adjust volume in real time.
+---
 
-🛠 Technologies Used
+## 🛠️ Tech Stack
 
-- Python
-- OpenCV
-- MediaPipe
-- Flask
-- Pycaw
+- **Python**
+- **OpenCV** – Video capture & processing  
+- **MediaPipe** – Hand landmark detection  
+- **Flask** – Backend & API handling  
+- **PyAutoGUI** – Volume key simulation  
+- **Pycaw** – System volume access  
+- **NumPy** – Mathematical calculations  
 
-⚙️ How it Works
+---
 
-- Webcam captures live video
-- MediaPipe detects hand landmarks
-- Distance between thumb and index finger is calculated
-- Volume is adjusted based on finger distance
+## 🌐 Features
 
-▶️ Run Project
+- Real-time gesture-based volume control  
+- Live webcam streaming in browser  
+- Volume bar with percentage display  
+- Gesture and detection status display  
+- Start/Stop camera control via UI  
+- REST API integration  
 
-1. Install dependencies:
-   pip install -r requirements.txt
+---
 
-2. Run the application:
-   python app.py
+## 📡 API Endpoints
 
-3. Open browser:
-   http://127.0.0.1:5000
+| Endpoint | Description |
+|--------|-------------|
+| `/` | Load main UI |
+| `/start` | Start webcam |
+| `/stop` | Stop webcam |
+| `/video` | Live video stream |
+| `/volume` | Get current volume |
+| `/gesture` | Get gesture & status |
 
-🎯 Features
+---
 
-- Real-time gesture-based volume control
-- Live webcam preview
-- Horizontal & vertical volume indicators
-- Start/Stop control buttons
+## 👨‍💻 Team Members
 
-👨‍💻 Team Members
-
-- Alok Kumar Agrahari 
-- Gokul
-- Gouri
-- Shubh Sahu
+- Alok Kumar Agrahari  
+- Gokul Raj R  
+- Gouri Pai  
+- Shubh Sahu  
 - Sabarinath KR
+
+## 📄 License
+
+This project is licensed under the MIT License.
