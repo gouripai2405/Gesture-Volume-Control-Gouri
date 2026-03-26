@@ -66,9 +66,9 @@ It provides real-time visual feedback and gesture status through a browser inter
 
 ## 👨‍💻 Team Members
 
-- Alok Kumar Agrahari  
-- Gokul Raj R  
+- Alok Kumar Agrahari
 - Gouri Pai  
+- Gokul Raj R  
 - Shubh Sahu  
 - Sabarinath KR
 
